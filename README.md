@@ -1,4 +1,4 @@
-# haskell-intro
+# tunda
 
 An archive of two Haskell slide decks written by **Erik Dominikus** in 2015:
 
